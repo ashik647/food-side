@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height:70px;
+    border:2px solid rgba(50, 200, 12, 0.832);
+    background-color: black;
+    border-radius: 7px;
+    
+
+    
+
+    
+}
+.ne{
+    display: flex;
+    justify-content:center;
+    
+   
+   
+}
+nav{
+    align-items: center;
+    margin-top: 20px;
+    
+}
+
+a{
+    color:white;
+    text-transform: capitalize;
+     text-decoration: none;
+     margin:100px;
+    
+
+}
+body{
+    background-color: #65c452;
+}
